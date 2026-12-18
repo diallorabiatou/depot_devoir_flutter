@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
             children: [
               const Icon(Icons.credit_card, size: 80),
               const SizedBox(height: 20),
-              const Text("Solde : 300 000 GNF"),
+              const Text("Solde : 500 000 GNF"),
               const SizedBox(height: 24),
               ElevatedButton(
                 onPressed: () => print("Envoyer de l argent"),
